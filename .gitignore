@@ -1,0 +1,6 @@
+node_modules
+dist
+old-version
+.claude
+.DS_Store
+.env*
