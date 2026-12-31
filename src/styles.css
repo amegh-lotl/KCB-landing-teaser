@@ -71,17 +71,7 @@ a{color:inherit}
   .motion .stage{height:520svh}
 }
 
-.how{padding:clamp(90px,11vw,170px) var(--pad)}
-.how h2{font-size:clamp(40px,5.4vw,84px)}
-.steps{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;margin-top:60px}
-.steps li{position:relative;min-height:340px;padding:32px;background:#2a0408;display:flex;flex-direction:column;justify-content:flex-end;perspective:2400px}
-.steps i{position:absolute;top:26px;left:32px;font:italic 400 76px/1 "Instrument Serif",serif;color:#ff5a66}
-.steps b{font:500 30px/1.15 "Inter Tight",sans-serif;letter-spacing:-.03em;margin-bottom:8px}
-.steps span{color:#ffffffd9}
-.flap{display:none;position:absolute;inset:0;background:linear-gradient(90deg,#a3000c,#f0152a);transform-origin:0 50%}
-.flap::after{content:"";position:absolute;right:18px;top:36%;height:28%;width:4px;background:linear-gradient(90deg,#2b0004,#ff8a92)}
-.motion .flap{display:block}
-.who{padding:0 var(--pad) clamp(100px,12vw,190px)}
+.who{padding:clamp(90px,11vw,170px) var(--pad) clamp(100px,12vw,190px)}
 .who p{font:500 clamp(31px,4.7vw,76px)/1.12 "Inter Tight",sans-serif;letter-spacing:-.035em;max-width:21em}
 .last{background:radial-gradient(110% 130% at 80% 40%,#f41622 0,var(--red) 28%,#9b000b 62%,#3a0005 100%);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px;align-items:end;padding:clamp(110px,13vw,200px) var(--pad)}
 .last h2{font-size:clamp(48px,7.6vw,124px)}
@@ -91,7 +81,6 @@ a{color:inherit}
 footer{display:flex;flex-wrap:wrap;gap:12px 48px;justify-content:space-between;padding:36px var(--pad) 44px;font-size:15px;color:#ffffffd9}
 .bar{display:none}
 @media(max-width:760px){
-  .steps{grid-template-columns:minmax(0,1fr);margin-top:40px}.steps li{min-height:230px;padding:24px}.steps i{left:24px;top:20px;font-size:60px}
   .last{grid-template-columns:minmax(0,1fr)}.last .btn{width:100%}.qr{display:none}
   footer{flex-direction:column;padding-bottom:120px}
   .bar{display:block;position:fixed;z-index:20;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#0f0304f0;transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}

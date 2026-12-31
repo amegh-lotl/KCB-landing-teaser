@@ -1,7 +1,6 @@
 import { useLayoutEffect } from "react";
 import startMotion from "./motion.js";
 import Stage from "./components/Stage.jsx";
-import HowItWorks from "./components/HowItWorks.jsx";
 import Who from "./components/Who.jsx";
 import LastCall from "./components/LastCall.jsx";
 import Footer from "./components/Footer.jsx";
@@ -21,7 +20,6 @@ export default function App() {
     <>
       <main>
         <Stage />
-        <HowItWorks />
         <Who />
         <LastCall />
       </main>

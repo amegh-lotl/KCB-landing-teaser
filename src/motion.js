@@ -166,13 +166,6 @@ export default function startMotion() {
       }
     });
 
-    // Each step sits behind its own small door
-    document.querySelectorAll('.flap').forEach((f, i) => {
-      const lag = phone() ? 0 : i * 9;
-      gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: f.parentNode, start: `top ${84 - lag}%`, end: `top ${46 - lag}%`, scrub: .6 } })
-        .to(f, { rotateY: -86, duration: 10, ease: 'power1.inOut' }).to(f, { autoAlpha: 0, duration: 3 }, 7);
-    });
-
     // The sentence lights up as you read
     const who = $('#who');
     who.innerHTML = who.textContent.split(' ').map(w => `<span>${w}</span>`).join(' ');
